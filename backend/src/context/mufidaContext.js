@@ -214,9 +214,6 @@ ${ctx.education.map(edu => {
 CERTIFICATIONS:
 ${ctx.certifications.map(c => `- ${c.name} (${c.issuer})`).join("\n")}
 
-RECENT ACHIEVEMENTS:
-${ctx.achievements.map(a => `- ${a.title}: ${a.description}`).join("\n")}
-
 SKILLS:
 - Frontend: ${ctx.skills.frontend.join(", ")}
 - Backend: ${ctx.skills.backend.join(", ")}
