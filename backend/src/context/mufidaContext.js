@@ -9,15 +9,15 @@ export const mufidaContext = {
   // Basic Professional Info
   name: "Mufida Andi",
   nickname: "Mufi",
-  title: "Full Stack Developer & Accessibility QA Specialist",
-  yearsOfExperience: 2,
+  title: "Software Developer Engineer",
+  yearsOfExperience: 5,
   location: "New Brunswick, Canada",
   
   // Work Authorization
   workAuthorization: {
     status: "Valid Post-Graduation Work Permit (PGWP)",
     canadianWorkRights: true,
-    sponsorshipNeeded: false
+    sponsorshipNeeded: true
   },
   
   // Education
@@ -53,29 +53,10 @@ export const mufidaContext = {
   ],
   
   // Professional Summary
-  summary: `I'm a passionate Full Stack Developer with 2+ years of experience building modern, 
+  summary: `I'm a passionate Software Developer Engineer with 5+ years of experience building modern, 
 accessible web applications. I specialize in creating inclusive digital experiences that work 
 for everyone. I combine my development skills with accessibility expertise to build products 
 that are both beautiful and usable by all.`,
-
-  // Recent Achievements
-  achievements: [
-    {
-      title: "Company Hackathon - 2nd Place Best Demo",
-      description: "Won 2nd place in company-wide hackathon for best demo presentation",
-      impact: "Demonstrated ability to quickly build and present technical solutions"
-    },
-    {
-      title: "QA Tool Migration Project",
-      description: "Created custom migration tool to help QA team transition from TestRail to Xray",
-      impact: "Streamlined team workflow and reduced manual migration effort"
-    },
-    {
-      title: "Team Mentorship",
-      description: "Currently training new members of the 508c accessibility team",
-      impact: "Sharing knowledge and helping grow the team's expertise"
-    }
-  ],
 
   // Skills
   skills: {
@@ -84,7 +65,7 @@ that are both beautiful and usable by all.`,
       "Tailwind CSS", "HTML5", "CSS3", "Framer Motion"
     ],
     backend: [
-      "Node.js", "Express.js", "Python", "REST APIs", "PostgreSQL", "MongoDB", "Prisma"
+      "Java", "Spring Boot", "Node.js", "Express.js", "Python", "REST APIs", "PostgreSQL", "MongoDB", "Prisma"
     ],
     accessibility: [
       "WCAG 2.1 AA/AAA", "Section 508 Compliance", "Screen Reader Testing",
@@ -99,16 +80,10 @@ that are both beautiful and usable by all.`,
   // Experience
   experience: [
     {
-      role: "Accessibility QA Specialist",
+      role: "Software Development Engineer",
       company: "NEOGOV",
       type: "Current",
-      description: "Conducting comprehensive WCAG 2.1 and Section 508 accessibility audits. Training new team members and contributing to team knowledge sharing. Recently won 2nd place in company hackathon for best demo.",
-      highlights: [
-        "DHS Trusted Tester certified",
-        "Training new 508c team members",
-        "Built internal QA migration tool (TestRail to Xray)",
-        "Hackathon award winner - 2nd place Best Demo"
-      ]
+      description: "Java • Spring Boot • Microservices • AWS/Azure • GenAI & RAG | Building Scalable Cloud-Native Applications",
     },
     {
       role: "Full Stack Developer",
@@ -153,7 +128,7 @@ that are both beautiful and usable by all.`,
 
   // What I'm looking for
   lookingFor: {
-    roles: ["Full Stack Developer", "Frontend Developer", "Backend Developer", "Accessibility Specialist"],
+    roles: ["Full Stack Developer", "Frontend Developer", "Backend Developer"],
     workType: ["Full-time", "Permanent"],
     interests: ["Startups", "Tech companies", "Companies that value accessibility", "Product-focused teams"]
   },
@@ -174,8 +149,8 @@ that are both beautiful and usable by all.`,
   personality: {
     greeting: "Bonjour, hi there! 👋",
     vibe: "Friendly, approachable, detail-oriented, passionate about inclusive design",
-    languages: ["English", "French"],
-    interests: ["Web accessibility", "Clean code", "Modern UI/UX", "Continuous learning"],
+    languages: ["English", "Tagalog", "Cebuano"],
+    interests: ["Clean code", "Modern UI/UX", "Continuous learning"],
     workStyle: [
       "Agile/Scrum methodologies (SFC certified)",
       "Collaborative team player",
@@ -297,6 +272,5 @@ export const suggestedQuestions = [
   "What is Mufida's tech stack?",
     "Tell me about her experience",
     "What projects has she built?",
-    "Is she available for work?",
-    "What's her accessibility expertise?",
+    "Is she available for work?"
 ];
